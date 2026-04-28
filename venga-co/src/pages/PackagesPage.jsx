@@ -1,5 +1,4 @@
 import CTASection from "../components/CTASection";
-import PageHero from "../components/PageHero";
 import PackageCard from "../components/PackageCard";
 import SectionHeader from "../components/SectionHeader";
 import { packagePlans } from "../data/siteContent";
@@ -7,17 +6,6 @@ import { packagePlans } from "../data/siteContent";
 function PackagesPage() {
   return (
     <>
-      <PageHero
-        eyebrow="Packages"
-        title="Choose the level of support that matches your move."
-        description="Whether you want light guidance or close transition support, each package is designed to help your relocation to Spain feel more structured and less stressful."
-        primaryCta={{ label: "Book a Consultation", to: "/contact" }}
-        secondaryCta={{ label: "How It Works", to: "/how-it-works" }}
-        badges={["Starter", "Standard", "Premium"]}
-        visualTitle="Flexible support packages for different relocation needs."
-        visualDescription="Every package begins with understanding your move, then shaping the support around your priorities, timeline, and destination in Spain."
-      />
-
       <section className="bg-[#F6F1E9] py-20">
         <div className="section-shell">
           <div className="grid gap-10 lg:grid-cols-[0.92fr_1.08fr]">

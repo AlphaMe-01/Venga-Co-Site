@@ -1,20 +1,29 @@
 import ContactForm from "../components/ContactForm";
-import PageHero from "../components/PageHero";
 import { contactDetails, footerDisclaimer } from "../data/siteContent";
 
 function ContactPage() {
   return (
     <>
-      <PageHero
-        eyebrow="Contact"
-        title="Start your relocation request."
-        description="Share your timeline, your destination, and the kind of support you need. From there, Venga Co. can guide you toward the next practical step."
-        primaryCta={{ label: "View Packages", to: "/packages" }}
-        secondaryCta={{ label: "Read FAQ", to: "/faq" }}
-        badges={["Consultation", "Guidance", "Planning"]}
-        visualTitle="A clear intake form makes the first conversation more useful."
-        visualDescription="The more context you share, the easier it is to recommend the right support package and next steps for your move."
-      />
+      <section className="contact-consultation-band border-b border-white/12 pt-8 text-white">
+        <div className="section-shell-wide">
+          <div className="mt-6 border-t border-white/12 pb-20 pt-14 sm:pb-24 sm:pt-16">
+            <div data-reveal="up" className="max-w-[78rem]">
+              <span className="eyebrow">Contact</span>
+              <p className="mt-5 text-[11px] font-semibold uppercase tracking-[0.24em] text-[#B68A5A]">
+                Consultation, intake, and practical next steps
+              </p>
+              <h1 className="mt-5 max-w-[18ch] text-balance text-[3.25rem] leading-[0.94] text-white sm:text-[4.15rem] lg:text-[4.7rem] xl:text-[4.95rem]">
+                Start your relocation request.
+              </h1>
+              <p className="mt-6 max-w-[45rem] text-balance text-base leading-[1.9] text-white/72 sm:text-[1.06rem]">
+                Share your timeline, your destination, and the kind of support
+                you need. From there, Venga Co. can guide you toward the next
+                practical step.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <section className="bg-[#F6F1E9] py-20">
         <div className="section-shell grid gap-8 xl:grid-cols-[1.15fr_0.85fr]">

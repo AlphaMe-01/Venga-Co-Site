@@ -55,7 +55,7 @@ function Footer() {
             <p className="leading-7">
               Guidance, coordination, and administrative support for moving to Spain.
             </p>
-            <p className="leading-7">Instagram / TikTok / Email</p>
+            <p className="leading-7">Instagram / @venga_team / Email</p>
           </div>
         </div>
 

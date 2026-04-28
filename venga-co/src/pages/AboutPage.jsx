@@ -1,45 +1,77 @@
 import CTASection from "../components/CTASection";
-import PageHero from "../components/PageHero";
 
 function AboutPage() {
   return (
     <>
-      <PageHero
-        eyebrow="About Venga Co."
-        title="Relocation support built to reduce confusion and increase confidence."
-        description="Venga Co. was created to help people feel less overwhelmed and more prepared when moving to Spain. The approach is warm, practical, and rooted in clear communication."
-        primaryCta={{ label: "Get Started", to: "/contact" }}
-        secondaryCta={{ label: "View Services", to: "/services" }}
-        badges={["Support", "Clarity", "Preparation"]}
-        visualTitle="Support created for the real-life pressure of moving abroad."
-        visualDescription="The founders understand how exciting and overwhelming a move can feel when you are arriving in a new country and trying to make sense of unfamiliar systems."
-      />
+      <section className="about-celebration-band border-b border-white/12 pt-8 text-white">
+        <div className="section-shell-wide">
+          <div className="mt-6 border-t border-white/12 pb-20 pt-14 sm:pb-24 sm:pt-16">
+            <div data-reveal="up" className="max-w-[78rem]">
+              <span className="eyebrow">About Venga Co.</span>
+              <p className="mt-5 text-[11px] font-semibold uppercase tracking-[0.24em] text-[#B68A5A]">
+                Guidance, coordination, and administrative support for moving to Spain
+              </p>
+              <h1 className="mt-5 max-w-[20ch] text-balance text-[3.25rem] leading-[0.94] text-white sm:text-[4.15rem] lg:text-[4.7rem] xl:text-[4.95rem]">
+                Relocation support built to reduce confusion and increase confidence.
+              </h1>
+              <p className="mt-6 max-w-[45rem] text-balance text-base leading-[1.9] text-white/72 sm:text-[1.06rem]">
+                Venga Co. was created to help people feel less overwhelmed and
+                more prepared when moving to Spain. The approach is warm,
+                practical, and rooted in clear communication.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <section className="bg-[#F6F1E9] py-20 text-[#2C2C2C]">
         <div className="section-shell">
           <div
             data-reveal="up"
-            className="overflow-hidden border border-[#2C2C2C]/12 bg-[#FCFAF6] px-8 py-10 sm:px-10 lg:px-12"
+            className="overflow-hidden border border-[#2C2C2C]/12 bg-[#FCFAF6] px-8 py-9 sm:px-10 lg:px-12"
           >
             <span className="eyebrow">About us</span>
-            <div className="mt-8 border-t border-[#2C2C2C]/10 pt-8">
-              <p
-                className="max-w-none text-[1.9rem] leading-[1.45] text-[#2C2C2C] sm:text-[2.2rem] lg:text-[2.55rem]"
-                style={{ fontFamily: "var(--font-serif)" }}
-              >
-                Venga Co. was created to help people feel less confused and more
-                prepared when moving to Spain. The founders understand how
-                overwhelming it can feel to arrive in a new country and try to
-                make sense of unfamiliar systems.
-              </p>
-              <p
-                className="mt-8 max-w-5xl text-base leading-8 text-[#2C2C2C]/72 sm:text-lg"
-              >
-                The focus is clear communication, practical support, and
-                guidance that feels human. Venga Co. is not a law firm, travel
-                agency, or real estate agency. The role is to help clients feel
-                more organized, more informed, and less alone.
-              </p>
+            <div className="mt-6 border-t border-[#2C2C2C]/10 pt-6">
+              <div className="max-w-4xl space-y-5 text-[0.98rem] leading-8 text-[#2C2C2C]/76 sm:text-[1.02rem]">
+                <p>
+                  Moving to Spain is often seen as the start of something
+                  exciting. A new chapter filled with opportunities,
+                  experiences, and growth. And in many ways, it is. But behind
+                  that move, there is another side people do not always talk
+                  about: the confusion, the delays, the uncertainty, and the
+                  feeling of trying to figure everything out on your own.
+                </p>
+                <p>
+                  We know this because we have lived it. From navigating
+                  paperwork and processes to understanding how things actually
+                  work here, there were moments where we felt lost,
+                  overwhelmed, and unsure of what to do next. We made mistakes,
+                  learned the hard way, and often wished we had someone to
+                  guide us through it all.
+                </p>
+                <p>
+                  That experience is what led to the creation of Venga Co. We
+                  built this platform to make your journey smoother than ours
+                  was. To give you the clarity, support, and honest guidance we
+                  wish we had when we first arrived. Our goal is simple: to
+                  help you move forward with confidence and avoid unnecessary
+                  stress along the way.
+                </p>
+                <p>
+                  Whether you are planning your move, already in Spain, or
+                  trying to settle in, you do not have to do it alone. We are
+                  here to simplify the process, guide you step by step, and
+                  make this transition feel more manageable.
+                </p>
+                <p>
+                  Because moving abroad is a big step, but with the right
+                  support, it can feel exactly how it is meant to: exciting,
+                  clear, and full of possibility.
+                </p>
+                <p className="pt-1 font-medium text-[#2C2C2C]">
+                  Welcome to Venga Co. — where your next chapter begins.
+                </p>
+              </div>
             </div>
           </div>
         </div>

@@ -295,5 +295,5 @@ export const footerDisclaimer =
 export const contactDetails = {
   email: "vengaco.team@outlook.com",
   instagram: "Instagram placeholder",
-  tiktok: "TikTok placeholder",
+  tiktok: "@venga_team",
 };

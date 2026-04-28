@@ -270,6 +270,215 @@ textarea {
   pointer-events: none;
 }
 
+.hero-murcia-band {
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(8, 8, 8, 0.99) 0%,
+      rgba(9, 9, 9, 0.98) 18%,
+      rgba(11, 11, 11, 0.95) 30%,
+      rgba(14, 14, 14, 0.7) 42%,
+      rgba(16, 16, 16, 0.34) 54%,
+      rgba(17, 17, 17, 0.1) 66%,
+      rgba(17, 17, 17, 0.02) 76%,
+      rgba(17, 17, 17, 0) 100%
+    ),
+    radial-gradient(circle at 84% 16%, rgba(247, 187, 123, 0.34), transparent 18rem),
+    radial-gradient(circle at 77% 24%, rgba(235, 157, 89, 0.18), transparent 20rem),
+    linear-gradient(180deg, rgba(255, 194, 126, 0.07), rgba(0, 0, 0, 0)),
+    url("/images/murcia-cathedral-hero.jpg");
+  background-position:
+    center,
+    center,
+    center,
+    center,
+    82% center;
+  background-repeat: no-repeat;
+  background-size:
+    cover,
+    cover,
+    cover,
+    cover,
+    cover;
+}
+
+.hero-murcia-band::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(0, 0, 0, 0.04), rgba(0, 0, 0, 0.16)),
+    radial-gradient(circle at 82% 10%, rgba(255, 222, 176, 0.14), transparent 16rem);
+  pointer-events: none;
+}
+
+.about-celebration-band {
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(6, 6, 6, 0.84) 0%,
+      rgba(7, 7, 7, 0.72) 18%,
+      rgba(9, 9, 9, 0.5) 34%,
+      rgba(11, 11, 11, 0.22) 50%,
+      rgba(12, 12, 12, 0.04) 62%,
+      rgba(13, 13, 13, 0) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.06) 0%,
+      rgba(0, 0, 0, 0.08) 42%,
+      rgba(0, 0, 0, 0.24) 100%
+    ),
+    url("/images/about-graduates-banner.png");
+  background-position:
+    center,
+    center,
+    72% 16%;
+  background-repeat: no-repeat;
+  background-size:
+    cover,
+    cover,
+    cover;
+}
+
+.about-celebration-band::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.015), rgba(0, 0, 0, 0.08));
+  pointer-events: none;
+}
+
+.contact-consultation-band {
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(6, 6, 6, 0.985) 0%,
+      rgba(7, 7, 7, 0.96) 18%,
+      rgba(9, 9, 9, 0.84) 32%,
+      rgba(11, 11, 11, 0.56) 46%,
+      rgba(12, 12, 12, 0.2) 60%,
+      rgba(13, 13, 13, 0) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.06) 0%,
+      rgba(0, 0, 0, 0.06) 42%,
+      rgba(0, 0, 0, 0.22) 100%
+    ),
+    url("/images/contact-banner.png");
+  background-position:
+    center,
+    center,
+    74% 28%;
+  background-repeat: no-repeat;
+  background-size:
+    cover,
+    cover,
+    cover;
+}
+
+.contact-consultation-band::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.015), rgba(0, 0, 0, 0.08));
+  pointer-events: none;
+}
+
+@media (max-width: 1024px) {
+  .hero-murcia-band {
+    background:
+      linear-gradient(
+        90deg,
+        rgba(8, 8, 8, 0.99) 0%,
+        rgba(10, 10, 10, 0.99) 56%,
+        rgba(14, 14, 14, 0.92) 72%,
+        rgba(17, 17, 17, 0.46) 86%,
+        rgba(17, 17, 17, 0.1) 100%
+      ),
+      radial-gradient(circle at 82% 14%, rgba(247, 187, 123, 0.28), transparent 14rem),
+      radial-gradient(circle at 74% 22%, rgba(235, 157, 89, 0.14), transparent 16rem),
+      linear-gradient(180deg, rgba(255, 194, 126, 0.05), rgba(0, 0, 0, 0)),
+      url("/images/murcia-cathedral-hero.jpg");
+    background-position:
+      center,
+      center,
+      center,
+      center,
+      72% center;
+    background-repeat: no-repeat;
+    background-size:
+      cover,
+      cover,
+      cover,
+      cover,
+      cover;
+  }
+
+  .about-celebration-band {
+    background:
+      linear-gradient(
+        90deg,
+        rgba(6, 6, 6, 0.9) 0%,
+        rgba(8, 8, 8, 0.78) 52%,
+        rgba(10, 10, 10, 0.42) 72%,
+        rgba(12, 12, 12, 0.12) 88%,
+        rgba(13, 13, 13, 0) 100%
+      ),
+      linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0.08) 0%,
+        rgba(0, 0, 0, 0.08) 40%,
+        rgba(0, 0, 0, 0.28) 100%
+      ),
+      url("/images/about-graduates-banner.png");
+    background-position:
+      center,
+      center,
+      68% 18%;
+    background-repeat: no-repeat;
+    background-size:
+      cover,
+      cover,
+      cover;
+  }
+
+  .contact-consultation-band {
+    background:
+      linear-gradient(
+        90deg,
+        rgba(6, 6, 6, 0.99) 0%,
+        rgba(8, 8, 8, 0.9) 54%,
+        rgba(10, 10, 10, 0.48) 74%,
+        rgba(12, 12, 12, 0.12) 90%,
+        rgba(13, 13, 13, 0) 100%
+      ),
+      linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0.08) 0%,
+        rgba(0, 0, 0, 0.08) 42%,
+        rgba(0, 0, 0, 0.26) 100%
+      ),
+      url("/images/contact-banner.png");
+    background-position:
+      center,
+      center,
+      68% 30%;
+    background-repeat: no-repeat;
+    background-size:
+      cover,
+      cover,
+      cover;
+  }
+}
+
 .hero-metric-card {
   position: relative;
   overflow: hidden;

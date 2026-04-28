@@ -1,22 +1,10 @@
 import CTASection from "../components/CTASection";
-import PageHero from "../components/PageHero";
 import SectionHeader from "../components/SectionHeader";
 import { processSteps } from "../data/siteContent";
 
 function HowItWorksPage() {
   return (
     <>
-      <PageHero
-        eyebrow="How it works"
-        title="A simple, supportive process from planning to arrival."
-        description="The goal is to make your next steps feel clear, practical, and manageable so you can focus on the move itself."
-        primaryCta={{ label: "Start the Intake Form", to: "/contact" }}
-        secondaryCta={{ label: "View Packages", to: "/packages" }}
-        badges={["Plan", "Prepare", "Arrive"]}
-        visualTitle="One clear path from first inquiry to smoother arrival."
-        visualDescription="Each step helps create structure around the move so clients know what to do, what to prepare, and where support fits in."
-      />
-
       <section className="bg-[#F6F1E9] py-20">
         <div className="section-shell">
           <div className="grid gap-10 lg:grid-cols-[0.92fr_1.08fr]">

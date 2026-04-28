@@ -1,5 +1,4 @@
 import CTASection from "../components/CTASection";
-import PageHero from "../components/PageHero";
 import SectionHeader from "../components/SectionHeader";
 import ServiceCard from "../components/ServiceCard";
 import {
@@ -13,17 +12,6 @@ function ServicesPage() {
 
   return (
     <>
-      <PageHero
-        eyebrow="Services"
-        title="Support that helps each part of the move feel more manageable."
-        description="Venga Co. offers practical relocation guidance, coordination, and administrative support for people preparing to move to Spain."
-        primaryCta={{ label: "Book a Consultation", to: "/contact" }}
-        secondaryCta={{ label: "View Packages", to: "/packages" }}
-        badges={["Planning", "Housing", "Arrival"]}
-        visualTitle="Support before departure, during planning, and after arrival."
-        visualDescription="The service mix is designed to help clients understand the process, stay organized, and feel supported through the transition."
-      />
-
       <section className="bg-[#F6F1E9] py-24">
         <div className="section-shell">
           <div className="grid gap-10 lg:grid-cols-[0.7fr_1.3fr] lg:items-start">
