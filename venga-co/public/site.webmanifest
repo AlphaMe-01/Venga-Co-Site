@@ -1,0 +1,16 @@
+{
+  "name": "Venga Co.",
+  "short_name": "Venga Co.",
+  "description": "Warm, practical Spain relocation support.",
+  "theme_color": "#171717",
+  "background_color": "#171717",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
