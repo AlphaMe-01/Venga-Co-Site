@@ -5,16 +5,16 @@ function AboutPage() {
     <>
       <section className="about-celebration-band border-b border-white/12 pt-8 text-white">
         <div className="section-shell-wide">
-          <div className="mt-6 border-t border-white/12 pb-20 pt-14 sm:pb-24 sm:pt-16">
+          <div className="mt-6 border-t border-white/12 pb-16 pt-12 sm:pb-24 sm:pt-16">
             <div data-reveal="up" className="max-w-[78rem]">
               <span className="eyebrow">About Venga Co.</span>
               <p className="mt-5 text-[11px] font-semibold uppercase tracking-[0.24em] text-[#B68A5A]">
                 Guidance, coordination, and administrative support for moving to Spain
               </p>
-              <h1 className="mt-5 max-w-[20ch] text-balance text-[3.25rem] leading-[0.94] text-white sm:text-[4.15rem] lg:text-[4.7rem] xl:text-[4.95rem]">
+              <h1 className="mt-5 max-w-[14ch] text-balance text-[2.75rem] leading-[0.96] text-white sm:max-w-[20ch] sm:text-[4.15rem] lg:text-[4.7rem] xl:text-[4.95rem]">
                 Relocation support built to reduce confusion and increase confidence.
               </h1>
-              <p className="mt-6 max-w-[45rem] text-balance text-base leading-[1.9] text-white/72 sm:text-[1.06rem]">
+              <p className="mt-5 max-w-[32rem] text-balance text-[0.98rem] leading-[1.8] text-white/72 sm:mt-6 sm:max-w-[45rem] sm:text-[1.06rem] sm:leading-[1.9]">
                 Venga Co. was created to help people feel less overwhelmed and
                 more prepared when moving to Spain. The approach is warm,
                 practical, and rooted in clear communication.

@@ -6,16 +6,16 @@ function ContactPage() {
     <>
       <section className="contact-consultation-band border-b border-white/12 pt-8 text-white">
         <div className="section-shell-wide">
-          <div className="mt-6 border-t border-white/12 pb-20 pt-14 sm:pb-24 sm:pt-16">
+          <div className="mt-6 border-t border-white/12 pb-16 pt-12 sm:pb-24 sm:pt-16">
             <div data-reveal="up" className="max-w-[78rem]">
               <span className="eyebrow">Contact</span>
               <p className="mt-5 text-[11px] font-semibold uppercase tracking-[0.24em] text-[#B68A5A]">
                 Consultation, intake, and practical next steps
               </p>
-              <h1 className="mt-5 max-w-[18ch] text-balance text-[3.25rem] leading-[0.94] text-white sm:text-[4.15rem] lg:text-[4.7rem] xl:text-[4.95rem]">
+              <h1 className="mt-5 max-w-[13ch] text-balance text-[2.75rem] leading-[0.96] text-white sm:max-w-[18ch] sm:text-[4.15rem] lg:text-[4.7rem] xl:text-[4.95rem]">
                 Start your relocation request.
               </h1>
-              <p className="mt-6 max-w-[45rem] text-balance text-base leading-[1.9] text-white/72 sm:text-[1.06rem]">
+              <p className="mt-5 max-w-[31rem] text-balance text-[0.98rem] leading-[1.8] text-white/72 sm:mt-6 sm:max-w-[45rem] sm:text-[1.06rem] sm:leading-[1.9]">
                 Share your timeline, your destination, and the kind of support
                 you need. From there, Venga Co. can guide you toward the next
                 practical step.

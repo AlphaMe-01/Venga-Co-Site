@@ -1043,6 +1043,117 @@ textarea {
   .stack-scene {
     min-height: 19rem;
   }
+
+  .hero-murcia-band {
+    background:
+      linear-gradient(
+        90deg,
+        rgba(8, 8, 8, 0.96) 0%,
+        rgba(10, 10, 10, 0.86) 40%,
+        rgba(13, 13, 13, 0.5) 62%,
+        rgba(17, 17, 17, 0.16) 82%,
+        rgba(17, 17, 17, 0) 100%
+      ),
+      linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0.08) 0%,
+        rgba(0, 0, 0, 0.14) 52%,
+        rgba(0, 0, 0, 0.22) 100%
+      ),
+      radial-gradient(circle at 84% 16%, rgba(247, 187, 123, 0.18), transparent 11rem),
+      url("/images/murcia-cathedral-hero.jpg");
+    background-position:
+      center,
+      center,
+      center,
+      74% center;
+    background-repeat: no-repeat;
+    background-size:
+      cover,
+      cover,
+      cover,
+      cover;
+  }
+
+  .about-celebration-band {
+    background:
+      linear-gradient(
+        90deg,
+        rgba(6, 6, 6, 0.88) 0%,
+        rgba(8, 8, 8, 0.7) 44%,
+        rgba(10, 10, 10, 0.28) 66%,
+        rgba(12, 12, 12, 0.06) 86%,
+        rgba(13, 13, 13, 0) 100%
+      ),
+      linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0.08) 0%,
+        rgba(0, 0, 0, 0.08) 40%,
+        rgba(0, 0, 0, 0.2) 100%
+      ),
+      url("/images/about-graduates-banner.png");
+    background-position:
+      center,
+      center,
+      54% 22%;
+    background-repeat: no-repeat;
+    background-size:
+      cover,
+      cover,
+      cover;
+  }
+
+  .contact-consultation-band {
+    background:
+      linear-gradient(
+        90deg,
+        rgba(6, 6, 6, 0.97) 0%,
+        rgba(8, 8, 8, 0.82) 42%,
+        rgba(10, 10, 10, 0.36) 66%,
+        rgba(12, 12, 12, 0.1) 86%,
+        rgba(13, 13, 13, 0) 100%
+      ),
+      linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0.08) 0%,
+        rgba(0, 0, 0, 0.1) 42%,
+        rgba(0, 0, 0, 0.22) 100%
+      ),
+      url("/images/contact-banner.png");
+    background-position:
+      center,
+      center,
+      72% 24%;
+    background-repeat: no-repeat;
+    background-size:
+      cover,
+      cover,
+      cover;
+  }
+}
+
+@media (max-width: 420px) {
+  .hero-murcia-band {
+    background-position:
+      center,
+      center,
+      center,
+      76% center;
+  }
+
+  .about-celebration-band {
+    background-position:
+      center,
+      center,
+      58% 20%;
+  }
+
+  .contact-consultation-band {
+    background-position:
+      center,
+      center,
+      76% 22%;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
